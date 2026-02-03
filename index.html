@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Solar System</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+                "lil-gui": "https://unpkg.com/lil-gui@0.19.1/dist/lil-gui.esm.min.js",
+                "gsap": "https://unpkg.com/gsap@3.12.5/index.js"
+            }
+        }
+    </script>
+  </head>
+  <body>
+    <div id="info">
+      <h1>3D Solar System Data Viz</h1>
+      <p>Left Click to Rotate | Right Click to Pan | Scroll to Zoom</p>
+      <div id="planet-info">Click a planet for details</div>
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

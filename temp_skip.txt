@@ -1,0 +1,1 @@
+(Binary content, but I'll generate a texture or use a simple color material for points first to keep it simple. I will skip creating a file here and just use code)
